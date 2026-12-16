@@ -1,8 +1,8 @@
 # AUREN Pocket — Handbuch
 
-**Dokumentversion:** 1.0  
-**Produktstand:** AUREN Pocket v1.4.0 — *Documentation Experience Update*  
-**Dokumentstand:** 2026-08-16  
+**Dokumentversion:** 1.1  
+**Produktstand:** AUREN Pocket v1.5.0 — *Clarity & Accessibility Update* (Veröffentlicht)  
+**Dokumentstand:** 2026-12-13  
 **Sprache:** Deutsch  
 **Produktadresse:** https://aurenpocket.ai.studio
 
@@ -67,6 +67,30 @@ Der Sprachwechsel:
 
 Die Sprache der Bedienoberfläche und die Sprache Deiner persönlichen Reflexionen sind voneinander unabhängig.
 
+### 2.4 Darstellung: Heller & Dunkler Modus
+
+AUREN Pocket unterstützt zwei explizite Darstellungsmodi: **Dunkler Modus** (Standard bei frischem Speicherzustand) und **Heller Modus**.
+
+Du kannst die Darstellung jederzeit über den kompakten Sonnen-/Mond-Umschalter wechseln — im Footer der Seitenleiste, im mobilen Header sowie bereits beim ersten Start direkt im lokalen Speicherhinweis (ohne den Hinweis dadurch zu schließen).
+
+Der Darstellungswechsel:
+
+- erfolgt sofort und ohne Seiten-Reload;
+- richtet sich ausschließlich nach Deiner bewussten Auswahl (keine automatische Übernahme von Betriebssystem- oder Browsereinstellungen);
+- wird lokal unter `auren_theme_v1` gespeichert;
+- bleibt vollständig unabhängig von Sprache (`auren_language_v1`), geöffnetem Modul, Entwürfen, Thought-Engineering-Timern und Deinen gespeicherten Reflexionen.
+
+### 2.5 Speicherung, Entwürfe und Reflexionsabschluss
+
+AUREN Pocket unterscheidet klar zwischen dauerhaft lokal gespeicherten Daten und sitzungsbezogenen Eingaben:
+
+- **Gespeicherte Reflexionen (dauerhaft browser-lokal):** Sobald Du eine Reflexion ausdrücklich speicherst, wird sie dauerhaft lokal im Speicher Deines Browsers (`localStorage`) abgelegt und steht im Reflexionsarchiv sowie für bewusste Exporte und AUREN-Übergaben bereit.
+- **Vorhandene dauerhafte Entwurfs- bzw. Zwischenstandsspeicherung:**
+  - **WORT-Prinzip:** Ein begonnener Entwurf wird lokal im Browser gespeichert (`auren_wort_draft_v1`), bis Du ihn speicherst oder zurücksetzt.
+  - **Thought Engineering:** Der aktive 30-Tage-Journey-Zustand einschließlich laufender Eingaben und 24-Stunden-Timer wird lokal über Autosave sowie manuelles **Zwischenstand speichern** dauerhaft im Browser gehalten (`auren_thought_engineering_journey_v1`).
+- **Sitzungsbezogene Entwürfe und ihre Grenzen:** In den übrigen Reflexionsmodulen (wie Tägliches Einchecken, Gedanken-Journal, ACR-Reflexion, Reflektieren mit System, Konsequenzen-Kompass und Einfluss-Formel) bleiben ungespeicherte Eingaben innerhalb der laufenden Sitzung erhalten, wenn Du zwischen Modulen wechselst, Browser-Zurück/Vorwärts nutzt, über das Logo zum Dashboard zurückkehrst oder Sprache bzw. Darstellung wechselst. Es gibt jedoch **kein allgemeines dauerhaftes Autosave** über alle Module hinweg: Beim Neuladen der Seite oder Schließen des Browsers bzw. Tabs gehen nicht gespeicherte sitzungsbezogene Entwürfe verloren.
+- **Einheitlicher Reflexionsabschluss und neue unabhängige Reflexionen:** Die eigenständigen Reflexionsmodule (**ACR-Reflexion**, **Reflektieren mit System**, **WORT-Prinzip**, **Konsequenzen-Kompass** und **Einfluss-Formel**) zeigen nach dem Speichern eine klare Abschlussbestätigung und bieten eine ausdrückliche Aktion, eine **neue, unabhängige Reflexion** zu beginnen — ohne den zuvor gespeicherten Eintrag zu überschreiben oder zu löschen und ohne versehentliche Duplikate zu erzeugen. **Tägliches Einchecken** und **Gedanken-Journal** behalten ihre tagesbezogene Logik; **Thought Engineering** behält seine 30-Tage-Reise- und 24-Stunden-Regeln.
+
 ---
 
 ## 3. Orientierung: Welches Modul passt zu meiner Situation?
@@ -115,6 +139,11 @@ AUREN Pocket gliedert die Funktionen in drei Bereiche.
 12. AUREN-Übergabe
 
 Die gleiche grundlegende Informationsarchitektur steht auf Desktop und Mobilgeräten zur Verfügung.
+
+Zusätzlich unterstützt AUREN Pocket:
+
+- **Browser-Zurück und -Vorwärts:** Du kannst zwischen zuletzt besuchten Modulen (einschließlich Dashboard) mit den gewohnten Browser-Schaltflächen wechseln. Aktive Reflexionsentwürfe bleiben innerhalb der laufenden Sitzung erhalten (für nicht dauerhaft gespeicherte Entwürfe jedoch nicht über ein Neuladen oder Schließen des Browsers hinaus); Sprachwechsel, Darstellungswechsel, aufklappbare Hinweise und einzelne Reflexionsschritte erzeugen keine unnötigen Verlaufseinträge.
+- **AUREN-Pocket-Logo als Dashboard-Einstieg:** Ein Klick oder Tippen auf das **AUREN-Pocket-Logo** in der Desktop-Seitenleiste, im mobilen Header oder im mobilen Navigationsmenü führt direkt zurück zum Dashboard — ohne Reload und ohne Verlust Deiner laufenden Sitzungseingaben.
 
 ---
 
@@ -270,6 +299,8 @@ Vor den drei ACR-Phasen erhält die Reflexion einen Arbeitstitel bzw. Ausgangspu
 - Situationen, in denen Fakt und Interpretation vermischt sind;
 - eine bewusste Neuausrichtung nach einem belastenden Moment.
 
+Nach dem Speichern bestätigt die Abschlussansicht die lokale Speicherung; Du kannst von dort aus gezielt eine neue, unabhängige ACR-Reflexion beginnen, ohne den gespeicherten Eintrag zu überschreiben.
+
 ---
 
 # 10. Reflektieren mit System / Reflecting with System
@@ -344,7 +375,7 @@ Du formulierst unter anderem:
 
 Zusammenfassung und Integration.
 
-Die Reflexion kann gespeichert und als Reflexionsprotokoll weiterverwendet werden.
+Die Reflexion kann lokal gespeichert, als Reflexionsprotokoll weiterverwendet und anschließend über die Abschlussansicht für eine neue, unabhängige Reflexion zurückgesetzt werden, ohne den gespeicherten Datensatz zu überschreiben.
 
 ## Geeignet für
 
@@ -407,6 +438,8 @@ Mögliche Perspektiven:
 
 Kanonische Akzentfarbe: **#0762d2**
 
+Ein begonnener WORT-Entwurf wird lokal im Browser gespeichert (`auren_wort_draft_v1`), bis Du ihn abschließt oder zurücksetzt. Nach dem Speichern ermöglicht die Abschlussansicht den Start einer neuen, unabhängigen WORT-Reflexion ohne Überschreiben früherer Einträge.
+
 ---
 
 # 12. Konsequenzen-Kompass / Consequences Compass
@@ -441,6 +474,8 @@ Der Kompass erzeugt keine automatische Entscheidung. Er hilft, Konsequenzen sich
 **Konsequenzen-Kompass → klar entscheiden → Bewegung II**
 
 Kanonische Akzentfarbe: **#b1b3b4**
+
+Nach dem Speichern bestätigt das Modul die Ablage im lokalen Archiv und bietet den Start einer neuen, unabhängigen Reflexion ohne Überschreiben bestehender Einträge.
 
 ---
 
@@ -486,6 +521,8 @@ AUREN Pocket visualisiert daraus ein Einflussprofil. Die Werte sind eine Reflexi
 **Einfluss-Formel → bewusst wirken → Bewegung III**
 
 Kanonische Akzentfarbe: **#f89d2d**
+
+Nach dem Speichern bestätigt das Modul die Ablage im lokalen Archiv und ermöglicht eine neue, unabhängige Reflexion ohne Überschreiben bestehender Einträge.
 
 ---
 
@@ -591,9 +628,26 @@ Achte darauf:
 - ein Export ist daher besonders sinnvoll, bevor Du Browserdaten löschst oder den Browser wechselst;
 - ein privates/Inkognito-Fenster ist kein dauerhafter Speicherort.
 
-## Bereinigen
+## Löschen und Bereinigen
 
-Das Löschen lokaler Daten ist nicht rückgängig zu machen. Prüfe vor einer umfassenden Bereinigung, ob Du die benötigten Inhalte exportiert hast.
+### Einzelne Einträge löschen
+
+Vor dem Löschen eines einzelnen Eintrags im Reflexionsarchiv öffnet sich stets ein barrierefreier, zweisprachiger Bestätigungsdialog mit dem Titel des betroffenen Eintrags sowie der ausdrücklichen Wahl zwischen **Abbrechen** (initial fokussiert, auch per `Escape` erreichbar) und **Eintrag löschen**.
+
+Der Dialog enthält dabei immer einen **visuell hervorgehobenen Hinweis** (ruhiger Bernstein-/Ocker-Rahmen mit Warnsymbol):
+
+> Auch eventuell vorhandene ungespeicherte Änderungen an diesem Eintrag werden verworfen.
+
+Für das Löschen einzelner Einträge gilt:
+
+- **Bei Bestätigung:** Der Eintrag wird aus dem lokalen Archiv auf diesem Gerät entfernt, und geöffnete Modulzustände, die direkt an genau diesen gelöschten Eintrag gebunden sind (z. B. dessen Abschlussansicht oder geöffnete Bearbeitung), werden bereinigt.
+- **Unabhängige Entwürfe bleiben erhalten:** Nicht mit dem gelöschten Eintrag verbundene, eigenständige ungespeicherte Entwürfe (im selben oder in anderen Modulen) werden nicht verworfen.
+- **Bei Abbruch:** Der Archiveintrag sowie alle geöffneten Modulzustände und Eingaben bleiben vollständig erhalten.
+- **Bereits zuvor exportierte Kopien bleiben unberührt:** Das Löschen entfernt den Eintrag aus dem aktiven lokalen App-Speicher dieses Browsers. Bereits zuvor erstellte Exporte (JSON-Backups, heruntergeladene Markdown-/JSON-Übergaben oder Kopien in der Zwischenablage) werden dadurch nicht gelöscht; eine forensische Datenlöschung wird nicht garantiert.
+
+### Gesamten lokalen Bestand bereinigen
+
+Das vollständige Löschen aller lokalen Daten im Archiv ist in der Anwendung nicht rückgängig zu machen. Prüfe vor einer umfassenden Bereinigung, ob Du alle benötigten Inhalte zuvor exportiert hast.
 
 ---
 
@@ -663,6 +717,11 @@ Zusätzlich kannst Du den Zeitraum bestimmen:
 - manuelle Auswahl konkreter Einträge.
 
 Damit lässt sich ein Gespräch mit AUREN auf genau die Inhalte begrenzen, die Du bewusst teilen möchtest.
+
+**Auswahlkonsistenz:**
+
+- Einträge, die Du im Reflexionsarchiv löschst, werden automatisch aus AUREN-Übergabe-Auswahlen, Vorschauen und neu erzeugten Exporten entfernt.
+- Eine bewusst geleerte manuelle Auswahl bleibt erhalten: AUREN Pocket wählt weder nach dem Abwählen aller Einträge noch nach dem Löschen des letzten manuell gewählten Eintrags automatisch alle übrigen Reflexionen aus.
 
 ---
 
@@ -821,7 +880,9 @@ AUREN Pocket:
 - synchronisiert persönliche Reflexionen nicht automatisch in eine Cloud;
 - sendet persönliche Reflexionen nicht automatisch an AUREN;
 - übersetzt Deine persönlichen Texte nicht automatisch;
-- schließt Thought-Engineering-Tage nicht automatisch ab.
+- schließt Thought-Engineering-Tage nicht automatisch ab;
+- bietet kein allgemeines dauerhaftes Autosave über alle Reflexionsmodule hinweg (dauerhafte Entwurfs-/Zwischenstandsspeicherung besteht im WORT-Prinzip und in Thought Engineering; andere ungespeicherte Entwürfe gelten nur innerhalb der laufenden Sitzung);
+- garantiert keine forensische Löschung und entfernt keine bereits zuvor exportierten Kopien.
 
 ---
 
@@ -904,13 +965,16 @@ Dort findest Du unter anderem:
 - Changelog;
 - Release-Historie;
 - Nutzungs-, Lizenz- und Copyrightinformationen;
+- In-App-Dokumentation (Handbuch und Cheatsheet direkt im Viewer mit DE-/EN-Wechsel);
 - weiterführende Links;
 - Möglichkeit, den lokalen Speicherhinweis erneut zu öffnen.
 
+Seit dem *Clarity & Accessibility Update* ist AUREN Pocket zudem gezielt für schmale Mobilbildschirme, Tastaturnavigation (inklusive Sprunglink zum Hauptinhalt, Escape-Steuerung und Fokusführung) sowie optionale, aufklappbare Orientierungshilfen in Reflexionsmodulen optimiert.
+
 Aktueller Produktstand dieses Handbuchs:
 
-**AUREN Pocket v1.3.2 — Visual Identity Consistency**  
-**Released: 2026-08-13**
+**AUREN Pocket v1.5.0 — Clarity & Accessibility Update**  
+**Stand: 2026-12-13 (Veröffentlicht)**
 
 ---
 

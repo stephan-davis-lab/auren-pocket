@@ -12,6 +12,27 @@ AUREN Pocket follows a pragmatic Semantic Versioning approach:
 
 ---
 
+## [1.5.0] — Clarity & Accessibility Update — 2026-12-13
+
+### Added
+
+- Browser-native Back and Forward navigation across modules, with session draft preservation.
+- Explicit Light and Dark Mode selection, independent of language; Dark Mode is the default for new storage.
+- Optional collapsible reflection guidance in ACR Reflection, WORD Principle, Consequences Compass and Influence Formula.
+- Consistent completion actions and confirmation before deleting individual reflections.
+
+### Changed and fixed
+
+- Improved mobile navigation, responsive layouts, keyboard navigation, focus handling, contrast and reduced-motion support.
+- Refined reflection completion and archive deletion behavior; deleted records are excluded from new Handover previews and exports without clearing unrelated unsaved drafts.
+- Clarified persistent local records, session-only drafts, and existing persistent WORD Principle and Thought Engineering progress.
+- Updated all four German and English Handbook and Cheatsheet documents.
+- Clarified the Handover principle: **Pocket structures. AUREN reflects. The human remains responsible.**
+
+The local-first principle remains unchanged. This release does not introduce automatic transmission or synchronization of personal reflection data.
+
+---
+
 ## [1.4.0] — Documentation Experience Update — 2026-08-16
 
 ### Added

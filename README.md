@@ -10,8 +10,8 @@ AUREN Pocket brings structured reflection into an accessible web application. It
 
 [**Open AUREN Pocket**](https://aurenpocket.ai.studio) · [**AUREN — AI Mentor**](https://chatgpt.com/g/g-692c9c62a300819199c04c0e3ad34b49-auren-ki-mentor)
 
-**Current release:** `v1.4.0 — Documentation Experience Update`  
-**Released:** 2026-08-16
+**Current release:** `v1.5.0 — Clarity & Accessibility Update`  
+**Released:** 2026-12-13
 
 > **Public repository notice:** This repository contains public product information, documentation, screenshots, release information, and contribution guidance. It does **not** contain the AUREN Pocket application source code.
 
@@ -34,6 +34,8 @@ AUREN Pocket brings structured reflection into an accessible web application. It
 ---
 
 ## A first look
+
+**Historical screenshots (v1.4.0, August 2026):** The images below illustrate the earlier interface. Updated v1.5.0 screenshots are pending review.
 
 ### Dashboard
 
@@ -176,6 +178,8 @@ Key principles:
 - personal entries are not sent to an AI model by default;
 - deleting browser/site data can remove local reflections;
 - private/incognito browser contexts use separate temporary storage.
+- saved reflections remain local; unsaved drafts in most modules are session-only. WORD Principle and Thought Engineering retain their existing persistent draft/progress support.
+- deleting a saved archive entry also discards unsaved changes attached to that entry; previously exported copies are unaffected.
 
 AUREN Pocket may access explicitly public editorial sources. This is not synchronization of personal reflection data.
 
@@ -187,7 +191,7 @@ For security and privacy reporting, see [SECURITY.md](SECURITY.md).
 
 AUREN Handover is a **deliberate, selective bridge** between Pocket and AUREN.
 
-> **Pocket transports.**  
+> **Pocket structures.**  
 > **AUREN reflects.**  
 > **The human remains responsible.**
 
@@ -236,18 +240,18 @@ Personal reflections, drafts, archive content, AAC, AUPF, ALIF, and AUREN Handov
 
 ## Current release
 
-### `v1.4.0 — Documentation Experience Update`
+### `v1.5.0 — Clarity & Accessibility Update`
 
 Highlights:
 
-- integrated in-app Documentation Viewer;
-- direct Handbook / Cheatsheet access from the Dashboard;
-- German / English document switching inside the viewer;
-- separate **Documentation** and **Links** sections in About AUREN Pocket;
-- direct access to **AUREN — AI Mentor**;
-- deliberate **Continue reflecting with AUREN** step in AUREN Handover;
-- safe Markdown rendering using `react-markdown` and `remark-gfm`;
-- no automatic handover or reflection-data transmission.
+- Browser Back/Forward navigation and direct Dashboard navigation, retaining visited module drafts during the session.
+- Explicit Light and Dark Mode selection (Dark by default for new storage).
+- Optional collapsible guidance in ACR Reflection, WORD Principle, Consequences Compass and Influence Formula.
+- Clearer saving, completion and starting a new independent reflection.
+- Consistent bilingual deletion confirmation, targeted removal of deleted records from the Handover selection, and preservation of unrelated drafts.
+- Improved mobile layouts, keyboard navigation, focus handling, visual contrast and reduced-motion support.
+- Updated German and English Handbook and Cheatsheet, with clarified local storage and draft behavior.
+- No automatic handover or transmission of personal reflection data.
 
 See [CHANGELOG.md](CHANGELOG.md) for the public release history.
 

@@ -1,8 +1,8 @@
 # AUREN Pocket — Cheatsheet
 
-**Dokumentversion:** 1.0  
-**Produktstand:** AUREN Pocket v1.4.0 — *Documentation Experience Update*  
-**Dokumentstand:** 2026-08-16  
+**Dokumentversion:** 1.1  
+**Produktstand:** AUREN Pocket v1.5.0 — *Clarity & Accessibility Update* (Veröffentlicht)  
+**Dokumentstand:** 2026-12-13  
 **Sprache:** Deutsch  
 **Produktadresse:** https://aurenpocket.ai.studio
 
@@ -20,9 +20,12 @@
 
 ## Bevor Du startest
 
-- **DE / EN** frei umschaltbar.
-- Deutsch ist bei frischem Speicher der Standard.
-- Deine persönlichen Reflexionen bleiben lokal in diesem Browser.
+- **DE / EN** jederzeit unabhängig von Darstellung, Modul, Entwürfen und Timern umschaltbar (Deutsch ist bei frischem Speicher Standard).
+- **Dunkler / Heller Modus** jederzeit ohne Reload umschaltbar (Dunkler Modus ist Standard; lokal unter `auren_theme_v1` gespeichert, keine automatische Systemerkennung, unabhängig von DE/EN).
+- **Browser-Zurück / Vorwärts** wechselt nachvollziehbar zwischen besuchten Modulen (einschließlich Dashboard); ein Klick auf das **AUREN-Pocket-Logo** führt ohne Reload zurück zum **Dashboard**.
+- **Gespeicherte Reflexionen** bleiben dauerhaft lokal in diesem Browser (`localStorage`).
+- **Vorhandene dauerhafte Entwurfsspeicherung:** WORT-Prinzip (`auren_wort_draft_v1`) und Thought Engineering (Autosave & **Zwischenstand speichern**).
+- **Sitzungsbezogene Entwürfe:** Ungespeicherte Eingaben in den übrigen Modulen bleiben während der laufenden Sitzung erhalten, gehen jedoch beim Neuladen der Seite oder Schließen des Browsers verloren (kein allgemeines dauerhaftes Autosave).
 - Keine automatische Geräte-/Browser-Synchronisierung.
 - Persönliche Texte werden nicht automatisch übersetzt.
 - Öffentliche LeetTime- und Thought-Engineering-Inhalte können online geladen werden.
@@ -214,7 +217,16 @@ Du kannst:
 - Einträge ansehen;
 - exportieren;
 - importieren;
-- Daten bereinigen.
+- einzelne Einträge oder den lokalen Bestand löschen.
+
+**Reflexionsabschluss:** Eigenständige Reflexionsmodule (ACR, Reflektieren mit System, WORT-Prinzip, Konsequenzen-Kompass, Einfluss-Formel) bestätigen das lokale Speichern klar und bieten den gezielten Start einer neuen, unabhängigen Reflexion, ohne bestehende Einträge zu überschreiben.
+
+**Einzelne Einträge löschen:**
+
+- Jeder einzelne Löschvorgang öffnet einen barrierefreien Bestätigungsdialog mit Eintragstitel, **Abbrechen** (initial fokussiert, auch per `Escape`) und **Eintrag löschen**.
+- Ein **visuell hervorgehobener Warnhinweis** (Bernstein-/Ocker-Box mit Warnsymbol) weist stets darauf hin: *„Auch eventuell vorhandene ungespeicherte Änderungen an diesem Eintrag werden verworfen.“*
+- Unabhängige, nicht zugehörige Entwürfe bleiben erhalten; ein Abbruch lässt Daten und Modulzustand unverändert.
+- **Bereits zuvor exportierte Kopien** bleiben unberührt (keine forensische Löschgarantie).
 
 **Merke:** Browser-/Gerätewechsel = vorher exportieren.
 
@@ -253,6 +265,8 @@ Zeitraum:
 - 30 Tage
 - Gesamt
 - manuelle Einzelauswahl
+
+**Auswahlkonsistenz:** Im Archiv gelöschte Einträge verschwinden automatisch aus Übergabe-Auswahlen, Vorschauen und neuen Exporten. Bewusst geleerte manuelle Auswahlen bleiben leer und werden nicht automatisch mit verbleibenden Einträgen gefüllt.
 
 ## AUREN-Kontextpaket
 
@@ -335,7 +349,9 @@ AUREN Pocket:
 - bewertet Dich nicht automatisch;
 - übersetzt Deine persönlichen Reflexionen nicht automatisch;
 - sendet Deine Reflexionen nicht automatisch an AUREN;
-- ist kein Cloud-Sync-Dienst.
+- ist kein Cloud-Sync-Dienst;
+- bietet kein allgemeines dauerhaftes Autosave über alle Module hinweg (dauerhafte Entwürfe/Zwischenstände bestehen im WORT-Prinzip und in Thought Engineering);
+- garantiert keine forensische Löschung und entfernt keine bereits zuvor exportierten Kopien.
 
 ---
 
@@ -347,5 +363,5 @@ AUREN Pocket:
 
 ---
 
-**AUREN Pocket v1.3.2 — Visual Identity Consistency**  
+**AUREN Pocket v1.5.0 — Clarity & Accessibility Update (Veröffentlicht)**  
 **© 2026 Stephan A. Davis. Alle Rechte vorbehalten.**

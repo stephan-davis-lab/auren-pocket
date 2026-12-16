@@ -1,8 +1,8 @@
 # AUREN Pocket — Handbook
 
-**Document version:** 1.0  
-**Product version:** AUREN Pocket v1.4.0 — *Documentation Experience Update*  
-**Document date:** 2026-08-16  
+**Document version:** 1.1  
+**Product version:** AUREN Pocket v1.5.0 — *Clarity & Accessibility Update* (Released)  
+**Document date:** 2026-12-13  
 **Language:** English  
 **Product URL:** https://aurenpocket.ai.studio
 
@@ -67,6 +67,30 @@ Changing the language:
 
 The language of the interface and the language of your personal reflections are independent of each other.
 
+### 2.4 Appearance: Light & Dark Mode
+
+AUREN Pocket supports two explicit appearance modes: **Dark Mode** (default in a fresh storage state) and **Light Mode**.
+
+You can switch appearance at any time using the compact Sun/Moon selector — in the sidebar footer, in the mobile header, and on first launch directly inside the Local Storage Notice (without dismissing the notice).
+
+Switching appearance:
+
+- takes effect immediately without a page reload;
+- follows only your explicit choice (no automatic detection of operating system or browser color schemes);
+- is stored locally under `auren_theme_v1`;
+- remains completely independent of language (`auren_language_v1`), your active module, drafts, Thought Engineering timers, and stored reflections.
+
+### 2.5 Storage, drafts, and reflection completion
+
+AUREN Pocket clearly distinguishes between persistently stored browser-local data and session-only inputs:
+
+- **Saved reflections (persistent browser-local storage):** Once you explicitly save a reflection, it is stored persistently in your browser's local storage (`localStorage`) and becomes available in the Reflection Archive as well as for deliberate exports and AUREN Handovers.
+- **Existing persistent draft and progress support:**
+  - **WORD Principle:** An in-progress draft is saved locally in your browser (`auren_wort_draft_v1`) until you save or reset it.
+  - **Thought Engineering:** The active 30-day journey state, including ongoing responses and the 24-hour timer, is persisted locally in your browser via autosave and manual **Save Progress** (`auren_thought_engineering_journey_v1`).
+- **Session-only drafts and their limitations:** In the remaining reflection modules (such as Daily Check-In, Thought Journal, ACR Reflection, Reflecting with System, Consequences Compass, and Influence Formula), unsaved inputs remain intact within the running session when you switch modules, use Browser Back/Forward, return to the Dashboard via the logo, or switch language or appearance. However, there is **no universal persistent autosave** across all modules: reloading the page or closing the browser or tab clears unsaved session-only drafts.
+- **Consistent reflection completion and independent new reflections:** The standalone reflection modules (**ACR Reflection**, **Reflecting with System**, **WORD Principle**, **Consequences Compass**, and **Influence Formula**) display a clear save confirmation upon completion and offer an explicit action to begin a **new, independent reflection** without overwriting or deleting the previously saved record and without creating unintended duplicates. **Daily Check-In** and **Thought Journal** retain their daily-entry semantics; **Thought Engineering** retains its 30-day journey and 24-hour rules.
+
 ---
 
 ## 3. Orientation: Which module fits my situation?
@@ -115,6 +139,11 @@ AUREN Pocket organizes its functions into three areas.
 12. AUREN Handover
 
 The same overall information architecture is available on desktop and mobile.
+
+In addition, AUREN Pocket supports:
+
+- **Browser Back and Forward:** You can move between previously visited modules (including the Dashboard) using your browser's native Back and Forward controls. Active reflection drafts remain preserved within the current session (though unsaved session-only drafts do not survive a page reload or browser closure); switching language, switching appearance, expanding disclosures, or stepping inside a module does not create redundant history entries.
+- **AUREN Pocket logo to Dashboard:** Clicking or tapping the **AUREN Pocket** logo in the desktop sidebar, mobile header, or mobile navigation drawer returns directly to the Dashboard without reloading the application or discarding your current in-session inputs.
 
 ---
 
@@ -268,6 +297,8 @@ Before the three ACR phases, the reflection receives a working title or starting
 - situations where fact and interpretation are mixed together;
 - conscious reorientation after a difficult moment.
 
+After saving, the completion view confirms local storage and provides an explicit action to begin a new, independent ACR reflection without overwriting the saved entry.
+
 ---
 
 # 10. Reflecting with System
@@ -342,7 +373,7 @@ You formulate areas such as:
 
 Summary and integration.
 
-The reflection can be saved and reused as a reflection summary.
+The reflection can be saved locally, reused as a reflection summary, and reset from the completion view to begin a new, independent reflection without overwriting the saved record.
 
 ## Useful for
 
@@ -407,6 +438,8 @@ Possible perspectives:
 
 Canonical accent color: **#0762d2**
 
+An in-progress WORD draft is stored locally in your browser (`auren_wort_draft_v1`) until you save or reset it. After saving, the completion view lets you start a new, independent WORD reflection without overwriting earlier entries.
+
 ---
 
 # 12. Consequences Compass
@@ -441,6 +474,8 @@ The Compass does not generate an automatic decision. It helps make consequences 
 **Consequences Compass → decide clearly → Movement II**
 
 Canonical accent color: **#b1b3b4**
+
+After saving, the module confirms storage in your local archive and provides an explicit action to begin a new, independent reflection without overwriting existing records.
 
 ---
 
@@ -486,6 +521,8 @@ AUREN Pocket visualizes an influence profile from these dimensions. The values a
 **Influence Formula → act consciously → Movement III**
 
 Canonical accent color: **#f89d2d**
+
+After saving, the module confirms storage in your local archive and lets you start a new, independent reflection without overwriting existing records.
 
 ---
 
@@ -591,9 +628,26 @@ Keep in mind:
 - exporting is especially useful before deleting browser data or changing browsers;
 - a private/incognito window is not a permanent storage location.
 
-## Clearing data
+## Deleting and clearing data
 
-Deleting local data cannot be undone. Before clearing a large amount of data, check whether you have exported the content you want to keep.
+### Deleting individual entries
+
+Before removing any individual entry in the Reflection Archive, AUREN Pocket opens an accessible bilingual confirmation dialog displaying the affected reflection title and an explicit choice between **Cancel** (focused initially, also triggered via `Escape`) and **Delete entry**.
+
+The dialog always displays a **visually distinct notice box** (calm amber/ochre border with a warning icon) stating:
+
+> Any unsaved changes associated with this entry will also be discarded.
+
+When deleting individual entries:
+
+- **When confirmed:** The entry is removed from the local archive on this device, and any open module state bound directly to that exact deleted record (such as its completion screen or open edits for that record) is cleared.
+- **Unrelated drafts remain preserved:** Independent unsaved drafts that are not bound to the deleted record (in the same or another module) are not discarded.
+- **When cancelled:** The archive entry and all open module state and inputs remain completely unchanged.
+- **Previously exported copies remain unaffected:** Deletion removes the entry from this browser's active local app storage. Copies you previously exported (such as JSON backups, downloaded Markdown/JSON handovers, or clipboard copies) are not removed; guaranteed forensic erasure is not claimed.
+
+### Clearing all local data
+
+Clearing all local data in the archive cannot be undone within the application. Before performing a full clear, check whether you have exported all content you want to keep.
 
 ---
 
@@ -663,6 +717,11 @@ You can also define the time range:
 - manual selection of specific entries.
 
 This makes it possible to limit a conversation with AUREN to exactly the content you consciously want to share.
+
+**Selection consistency:**
+
+- Entries deleted in the Reflection Archive are automatically removed from AUREN Handover selections, previews, and newly generated exports.
+- Intentionally empty manual selections are preserved: AUREN Pocket never automatically selects all remaining reflections after you clear a manual selection or delete the last manually selected entry.
 
 ---
 
@@ -815,7 +874,9 @@ AUREN Pocket:
 - does not automatically synchronize personal reflections to a cloud;
 - does not automatically send personal reflections to AUREN;
 - does not automatically translate your personal writing;
-- does not automatically complete Thought Engineering days.
+- does not automatically complete Thought Engineering days;
+- does not provide universal persistent autosave across all reflection modules (persistent draft/progress storage exists in the WORD Principle and Thought Engineering; other unsaved drafts apply only within the current session);
+- does not guarantee forensic erasure and does not remove previously exported copies.
 
 ---
 
@@ -898,13 +959,16 @@ There you can find:
 - changelog;
 - release history;
 - use, licensing, and copyright information;
+- in-app documentation (Handbook and Cheatsheet directly inside the viewer with DE/EN switching);
 - further links;
 - the option to reopen the Local Storage Notice.
 
+As of the *Clarity & Accessibility Update*, AUREN Pocket also includes dedicated refinements for narrow mobile screens, keyboard navigation (including a skip-to-content link, Escape handling, and focus management), and optional collapsible orientation guidance inside reflection modules.
+
 Current product version for this handbook:
 
-**AUREN Pocket v1.3.2 — Visual Identity Consistency**  
-**Released: 2026-08-13**
+**AUREN Pocket v1.5.0 — Clarity & Accessibility Update**  
+**Status: 2026-12-13 (Released)**
 
 ---
 

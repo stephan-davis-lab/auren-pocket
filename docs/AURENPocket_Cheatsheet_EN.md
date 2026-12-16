@@ -1,8 +1,8 @@
 # AUREN Pocket — Cheatsheet
 
-**Document version:** 1.0  
-**Product version:** AUREN Pocket v1.4.0 — *Documentation Experience Update*  
-**Document date:** 2026-08-16  
+**Document version:** 1.1  
+**Product version:** AUREN Pocket v1.5.0 — *Clarity & Accessibility Update* (Released)  
+**Document date:** 2026-12-13  
 **Language:** English  
 **URL:** https://aurenpocket.ai.studio
 
@@ -12,7 +12,7 @@
 
 **A local-first reflection companion for orientation, self-leadership, and conscious development.**
 
-> Pocket transports.  
+> Pocket structures.  
 > AUREN reflects.  
 > The human remains responsible.
 
@@ -20,9 +20,12 @@
 
 ## Before you begin
 
-- **DE / EN** can be switched at any time.
-- German is the default in a fresh storage state.
-- Your personal reflections remain local in this browser.
+- **DE / EN** can be switched at any time independently of appearance, active module, drafts, and timers (German is the default in a fresh storage state).
+- **Dark / Light Mode** can be switched at any time without reload (Dark Mode is the default; stored locally via `auren_theme_v1` with no automatic OS/browser theme detection, independent of DE/EN).
+- **Browser Back / Forward** moves predictably between visited modules (including the Dashboard); clicking the **AUREN Pocket** logo returns to the **Dashboard** without reload.
+- **Saved reflections** are stored persistently in this browser (`localStorage`).
+- **Existing persistent draft support:** WORD Principle (`auren_wort_draft_v1`) and Thought Engineering (autosave & **Save Progress**).
+- **Session-only drafts:** Unsaved inputs in the other modules remain preserved during the running session, but are lost upon page reload or closing the browser (no universal persistent autosave).
 - No automatic synchronization between devices or browsers.
 - Personal writing is not automatically translated.
 - Public LeetTime and Thought Engineering content may be loaded online.
@@ -216,7 +219,16 @@ You can:
 - review entries;
 - export;
 - import;
-- clear data.
+- delete individual entries or clear local data.
+
+**Reflection completion:** Standalone reflection modules (ACR, Reflecting with System, WORD Principle, Consequences Compass, Influence Formula) clearly confirm local saving and let you begin a new, independent reflection without overwriting existing records.
+
+**Deleting individual entries:**
+
+- Every individual deletion opens an accessible confirmation dialog showing the entry title, **Cancel** (focused initially, also triggered via `Escape`), and **Delete entry**.
+- A **visually distinct warning notice** (amber/ochre box with a warning icon) always states: *“Any unsaved changes associated with this entry will also be discarded.”*
+- Unrelated drafts remain preserved; cancelling leaves all data and module state unchanged.
+- **Previously exported copies** remain unaffected (no guaranteed forensic erasure).
 
 **Remember:** changing browser or device = export first.
 
@@ -255,6 +267,8 @@ Time range:
 - 30 days
 - all
 - manual selection
+
+**Selection consistency:** Entries deleted in the archive are automatically removed from Handover selections, previews, and newly generated exports. Intentionally empty manual selections stay empty and are never auto-filled with remaining entries.
 
 ## AUREN Context Package
 
@@ -337,7 +351,9 @@ AUREN Pocket:
 - does not automatically evaluate you;
 - does not automatically translate your personal reflections;
 - does not automatically send your reflections to AUREN;
-- is not a cloud-sync service.
+- is not a cloud-sync service;
+- does not provide universal persistent autosave across all modules (persistent draft/progress storage exists in the WORD Principle and Thought Engineering);
+- does not guarantee forensic erasure and does not remove previously exported copies.
 
 ---
 
@@ -349,5 +365,5 @@ AUREN Pocket:
 
 ---
 
-**AUREN Pocket v1.3.2 — Visual Identity Consistency**  
+**AUREN Pocket v1.5.0 — Clarity & Accessibility Update (Released)**  
 **© 2026 Stephan A. Davis. All Rights Reserved.**
